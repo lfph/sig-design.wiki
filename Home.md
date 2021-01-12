@@ -12,8 +12,8 @@ Password: 819173
 
 ### Want to talk to someone? Give feedback?
 
-Juhan Sonin, juhan@mit.edu
-[Note: we need an email alias, design@lfph.io, that goes to the group of us... so we can respond quickly and have group awareness of communications.]
+Juhan Sonin, juhan@mit.edu  
+[Note: we need an email alias, design@lfph.io, that goes to the group of us... so we can respond quickly and have group awareness of communications.]. 
 Open Source Design mentor: Eriol Fox
 
 

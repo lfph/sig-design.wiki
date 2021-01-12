@@ -2,7 +2,7 @@ The LFPH Design Wiki
 
 ### Meetings
 Monthly 30min meetings on the 
-1st Thursday of each month, 2p ET
+1st Thursday of each month, 2p ET / 7p GMT
 
 Zoom (for now):
 https://mit.zoom.us/j/92866668948?pwd=dGx4QVJhK1QwSHJId1IwdHZYcEpUQT09

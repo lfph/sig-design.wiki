@@ -14,7 +14,8 @@ Password: 819173
 
 Juhan Sonin, juhan@mit.edu  
 [Note: we need an email alias, design@lfph.io, that goes to the group of us... so we can respond quickly and have group awareness of communications.].  
-Open Source Design mentor: Eriol Fox
+Open Source Design mentor: Eriol Fox. 
+Eriol's availability + sign up: https://calendly.com/eriol-does-design/linux-public-health-oss-design-onboarding-mentoring-c?month=2021-01
 
 
 

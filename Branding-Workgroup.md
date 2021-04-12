@@ -4,12 +4,12 @@ Research, design, and ship a Linux Foundation Public Health story, mark, and com
 
 ## People & Process
 
-Live by open source rules: post early, post publicly, ask for feedback, iterate<br>
-Project lead: Jenny Wanger
-Team: Eriol Fox, Ed Warnicke, Juhan Sonin
+Live by open source rules: post early, post publicly, ask for feedback, iterate.  
+Project lead: Jenny Wanger. 
+Team: Eriol Fox, Ed Warnicke, Juhan Sonin. 
 
-Ask questions, critique on the LFPH slack.
-Bi-weekly open forums/meetings (every other Monday at 1p ET)
+Ask questions, critique on the LFPH slack.  
+Bi-weekly open forums/meetings (every other Monday at 1p ET). 
 
 ## Tasks
 
@@ -27,24 +27,29 @@ Putting it all together:
 
 ## Key Dates
 
-Thu 22.Apr = plan, task list, funding level, staffing
+Thu 22.Apr
+* plan, task list, funding level, staffing
 
-Thu 6.May = audience, 1-liners, vision statement
+Thu 6.May
+* audience, 1-liners, vision statement
 
-Thu 20.May = draft concept sketches,
-1-liners and vision statement v.02,
-feedback cycles with key stakeholders
+Thu 20.May =
+* draft concept sketches,
+* 1-liners and vision statement v.02,
+* feedback cycles with key stakeholders
 
-Thu 3.Jun = audience, 1-liners, vision statement v.1,
-concept sketches v.02,
-broader messaging v.01
+Thu 3.Jun
+* audience, 1-liners, vision statement v.1,
+* concept sketches v.02,
+* broader messaging v.01
 
-Thu 17.Jun = 
-feedback cycles with key stakeholders
-... 
+Thu 17.Jun 
+* feedback cycles with key stakeholders
+* ... 
 
-Thu 8.Jul = packaged materials, ready for public review
-Draft presentation for LHPF reveal/1st birthday
+Thu 8.Jul
+* packaged materials, ready for public review
+* Draft presentation for LHPF reveal/1st birthday
 
 **Thu 15.Jul.21 = main deadline**
-Deliver messaging and marks/symbol/logo
+* Deliver messaging and marks/symbol/logo

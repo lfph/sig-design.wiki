@@ -4,7 +4,7 @@ Research, design, and ship a Linux Foundation Public Health story, mark, and com
 
 ## People & Process
 
-Live by open source rules: post early, post publicly, ask for feedback, iterate
+Live by open source rules: post early, post publicly, ask for feedback, iterate<br>
 Project lead: Jenny Wanger
 Team: Eriol Fox, Ed Warnicke, Juhan Sonin
 

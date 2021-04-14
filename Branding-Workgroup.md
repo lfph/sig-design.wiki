@@ -11,6 +11,10 @@ Team: Eriol Fox, Ed Warnicke, Juhan Sonin, and you!.
 Ask questions, critique on the LFPH slack.  
 Bi-weekly open forums/meetings (every other Monday at 1p ET). 
 
+## Meeting notes
+
+All meeting notes are available [here](https://github.com/lfph/sig-design/blob/master/branding-task-force/meeting-notes.md).
+
 ## Tasks
 
 Start with...
